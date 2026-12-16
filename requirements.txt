@@ -1,0 +1,7 @@
+pandas<3
+numpy>=2.3.3
+scikit-learn
+catboost
+evidently==0.7.21
+prometheus-client
+pyarrow

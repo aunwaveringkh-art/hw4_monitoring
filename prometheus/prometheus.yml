@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+rule_files:
+  - "C:/Users/User/Desktop/hw4_monitoring/prometheus/alert_rules.yml"
+
+scrape_configs:
+  - job_name: "ml_model"
+    static_configs:
+      - targets: ["localhost:8000"]

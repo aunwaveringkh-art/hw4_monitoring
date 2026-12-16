@@ -1,0 +1,11 @@
+groups:
+  - name: model_quality_alerts
+    rules:
+      - alert: ModelF1Degraded
+        expr: model_f1_score < 0.75
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "F1 модели упал ниже порога"
+          description: "Текущий F1 = {{ $value }}. Порог 0.75. Требуется переобучение."
