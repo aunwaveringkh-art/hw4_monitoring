@@ -63,6 +63,7 @@ python src/02_simulate_drift.py
 python src/03_detect_drift_evidently.py
 python src/04_fairness_sex.py
 python src/05_export_prometheus.py
+```
 
 ## Prometheus + Alertmanager
 ```bash
@@ -97,7 +98,7 @@ reports/data_drift_report.html — отчёт Evidently
 
 ---
 
-## Что важно не перепутать (из презентации)
+## Что важно не перепутать
 
 - **`age + 5`** — это **data drift** (меняется распределение X). Его ловит `DataDriftPreset`.
 - **Инверсия меток** — это **concept drift** (меняется связь X→y). Его ловит `TargetDriftPreset`.
